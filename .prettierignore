@@ -1,0 +1,24 @@
+# Dependencies
+node_modules
+
+# Build outputs
+.next
+out
+dist
+build
+
+# Lock files
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+# Cache
+.cache
+.turbo
+
+# Public assets (may contain non-code files)
+public
+
+# Config files that should remain as-is
+components.json
+
